@@ -1,0 +1,6 @@
+# Ignore the virtual environment
+chip_env_311/
+__pycache__/
+
+# Ignore HuggingFace Cache
+.cache/
