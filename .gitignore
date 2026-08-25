@@ -1,6 +1,12 @@
-# Ignore the virtual environment
+# Ignore the virtual environments
 chip_env_311/
+chip_llm_env/
 __pycache__/
 
 # Ignore HuggingFace Cache
 .cache/
+
+# Ignore massive model weights (GitHub 100MB limit)
+*.gguf
+merged-chip-model/
+chip-design-model/
